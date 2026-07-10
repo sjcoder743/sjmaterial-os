@@ -1,0 +1,18 @@
+SJMaterial-OS/
+│
+├── docs/
+│   ├── 00-PRD.md
+│   ├── 01-Information-Architecture.md
+│   ├── 02-Database-Design.md
+│   ├── 03-Tech-Stack.md
+│   ├── 04-Design-System.md
+│   ├── 05-API-Planning.md
+│   ├── 06-Development-Roadmap.md
+│   ├── 07-Future-Features.md
+│   └── 08-Deployment.md
+│
+├── apps/
+├── packages/
+├── prisma/
+├── public/
+└── README.md
